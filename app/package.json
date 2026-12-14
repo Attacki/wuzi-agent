@@ -1,0 +1,11 @@
+{
+  "name": "@wuzi-agent/agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts",
+  "dependencies": {
+    "@wuzi-agent/core": "workspace:*",
+    "@wuzi-agent/tools": "workspace:*"
+  }
+}
